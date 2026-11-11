@@ -5,7 +5,7 @@
 # This file is sourced by the entry, so shellcheck cannot see who reads these two.
 # shellcheck disable=SC2034
 agent_describe="Claude Code (@anthropic-ai/claude-code)"
-agent_model_default="claude-sonnet-4-6"
+agent_model_default="anthropic/claude-sonnet-5-5"
 
 agent_setup() {
   [ -n "${MODEL:-}" ] && export ANTHROPIC_MODEL="$MODEL"
