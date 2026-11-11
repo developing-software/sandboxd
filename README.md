@@ -1,5 +1,13 @@
 # sandboxd
 
+> [!WARNING]
+> **Experimental.** This is a personal project, not hardened or supported, and its API
+> changes without notice. To run agents in sandboxes for real, use a maintained runtime:
+> [NVIDIA OpenShell](https://github.com/NVIDIA/OpenShell) (policy-enforced sandboxes for
+> coding agents), [Agent Substrate](https://github.com/agent-substrate/substrate)
+> (agent sessions multiplexed onto Kubernetes workers), or
+> [Google AX](https://github.com/google/ax) (an agent executor built on Agent Substrate).
+
 Run disposable sandboxes on machines you own, watch them in a browser terminal, and open
 any port they listen on through a link.
 
